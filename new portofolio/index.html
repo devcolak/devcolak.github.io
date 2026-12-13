@@ -1,0 +1,744 @@
+<!doctype html>
+<html lang="ar" dir="rtl" data-theme="dark">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description"
+    content="Muhammed Colak (محمد جولاق) — Software Engineer & Full-Stack Systems Architect specializing in Laravel, CRM/ERP platforms, API integrations, and cloud infrastructure." />
+  <title>Muhammed Colak | Software Engineer</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@300;400;500;600;700&family=IBM+Plex+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap"
+    rel="stylesheet" />
+
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+
+<body>
+  <!-- Background Architecture Grid -->
+  <div class="bg-grid" aria-hidden="true"></div>
+  <div class="bg-glow bg-glow-1" aria-hidden="true"></div>
+  <div class="bg-glow bg-glow-2" aria-hidden="true"></div>
+
+  <!-- ====== Header / Navbar ====== -->
+  <header class="site-header" id="siteHeader">
+    <div class="container header-inner">
+      <a href="#home" class="brand" aria-label="Muhammed Colak Home">
+        <img src="./assets/images/logo/logo-white.svg" alt="Colak Logo" class="brand-logo logo-dark" />
+        <img src="./assets/images/logo/logo.svg" alt="Colak Logo" class="brand-logo logo-light" />
+        <span class="brand-tag font-mono">&lt;devcolak /&gt;</span>
+      </a>
+
+      <nav class="nav-links" id="navMenu" aria-label="Primary Navigation">
+        <a href="#home" class="nav-link active" data-i18n="nav.home">الرئيسية</a>
+        <a href="#about" class="nav-link" data-i18n="nav.about">من أنا</a>
+        <a href="#services" class="nav-link" data-i18n="nav.services">الخدمات</a>
+        <a href="#projects" class="nav-link" data-i18n="nav.projects">أعمالي</a>
+        <a href="#faq" class="nav-link" data-i18n="nav.faq">الأسئلة الشائعة</a>
+        <a href="#contact" class="nav-link" data-i18n="nav.contact">تواصل معي</a>
+      </nav>
+
+      <div class="header-actions">
+        <div class="lang-switcher font-mono" role="group" aria-label="Language Switcher">
+          <button type="button" class="lang-opt active" data-lang="ar">AR</button>
+          <button type="button" class="lang-opt" data-lang="en">EN</button>
+          <button type="button" class="lang-opt" data-lang="tr">TR</button>
+        </div>
+
+        <button type="button" class="icon-btn" id="themeToggle" aria-label="Toggle Theme">
+          <svg class="icon-sun" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+            stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2"></path>
+            <path d="M12 20v2"></path>
+            <path d="m4.93 4.93 1.41 1.41"></path>
+            <path d="m17.66 17.66 1.41 1.41"></path>
+            <path d="M2 12h2"></path>
+            <path d="M20 12h2"></path>
+            <path d="m6.34 17.66-1.41 1.41"></path>
+            <path d="m19.07 4.93-1.41 1.41"></path>
+          </svg>
+          <svg class="icon-moon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+            stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"></path>
+          </svg>
+        </button>
+
+        <a href="https://wa.me/+905378239405" target="_blank" rel="noopener noreferrer"
+          class="btn btn-primary btn-sm header-cta" data-i18n="nav.cta">
+          استشارة مجانية
+        </a>
+
+        <button type="button" class="icon-btn mobile-menu-btn" id="mobileMenuBtn" aria-label="Toggle Menu"
+          aria-expanded="false">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+            stroke-linecap="round" stroke-linejoin="round">
+            <line x1="4" y1="6" x2="20" y2="6"></line>
+            <line x1="4" y1="12" x2="20" y2="12"></line>
+            <line x1="4" y1="18" x2="20" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- ====== Hero Section ====== -->
+    <section id="home" class="hero-section">
+      <div class="container hero-grid">
+        <div class="hero-copy reveal">
+          <div class="status-pill">
+            <span class="status-dot"></span>
+            <span data-i18n="hero.badge">متاح للعمل عن بُعد والاستشارات التقنية</span>
+          </div>
+
+          <h1 class="hero-title">
+            <span class="hero-name" data-i18n="hero.name">محمد جولاق</span>
+            <span class="hero-role gradient-text" data-i18n="hero.role">مهندس برمجيات ومعمار أنظمة الويب</span>
+          </h1>
+
+          <p class="hero-subtitle" data-i18n="hero.subtitle">
+            أصمم وأبني أنظمة برمجية متكاملة (Full-Stack)، منصات CRM وERP، وواجهات API قابلة للتوسع تساعد الشركات والأفراد على تحويل الأفكار المعقدة إلى منتجات رقمية موثوقة وعالية الأداء.
+          </p>
+
+          <div class="hero-actions">
+            <a href="#projects" class="btn btn-primary">
+              <span data-i18n="hero.ctaProjects">استعرض أعمالي</span>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                stroke-linecap="round" stroke-linejoin="round" class="dir-arrow">
+                <path d="m15 18-6-6 6-6"></path>
+              </svg>
+            </a>
+            <a href="#contact" class="btn btn-ghost" data-i18n="hero.ctaContact">
+              تواصل معي
+            </a>
+          </div>
+
+          <div class="hero-metrics">
+            <div class="metric-item">
+              <span class="metric-value font-mono">+30</span>
+              <span class="metric-label" data-i18n="hero.stat1">مشروع وتدريب ناجح</span>
+            </div>
+            <div class="metric-divider"></div>
+            <div class="metric-item">
+              <span class="metric-value font-mono">#1</span>
+              <span class="metric-label" data-i18n="hero.stat2">الأول على دفعة برمجة الحاسوب</span>
+            </div>
+            <div class="metric-divider"></div>
+            <div class="metric-item">
+              <span class="metric-value font-mono">2017</span>
+              <span class="metric-label" data-i18n="hero.stat3">بداية الشغف البرمجي</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Interactive Developer Workbench Card -->
+        <div class="hero-workbench reveal" style="--delay: 0.12s">
+          <div class="terminal-card">
+            <div class="terminal-topbar">
+              <div class="terminal-dots" aria-hidden="true">
+                <span class="dot dot-red"></span>
+                <span class="dot dot-amber"></span>
+                <span class="dot dot-green"></span>
+              </div>
+              <div class="terminal-tabs" role="tablist" aria-label="Developer Specs">
+                <button type="button" class="tab-btn active font-mono" data-tab="stack" role="tab"
+                  aria-selected="true">stack.ts</button>
+                <button type="button" class="tab-btn font-mono" data-tab="systems" role="tab"
+                  aria-selected="false">systems.json</button>
+                <button type="button" class="tab-btn font-mono" data-tab="impact" role="tab"
+                  aria-selected="false">impact.md</button>
+              </div>
+              <span class="terminal-badge font-mono">PHP / Laravel</span>
+            </div>
+
+            <div class="terminal-body font-mono" dir="ltr">
+              <pre class="code-pane active" data-pane="stack"><code><span class="tk-kw">export const</span> <span class="tk-id">engineer</span> = {
+  <span class="tk-prop">name</span>: <span class="tk-str">"Muhammed Colak"</span>,
+  <span class="tk-prop">handle</span>: <span class="tk-str">"@devcolak"</span>,
+  <span class="tk-prop">education</span>: <span class="tk-str">"Computer Prog. (1st Rank '23) · Computer Eng. (4th Yr)"</span>,
+  <span class="tk-prop">coreStack</span>: [<span class="tk-str">"PHP"</span>, <span class="tk-str">"Laravel"</span>, <span class="tk-str">"JavaScript"</span>, <span class="tk-str">"MySQL"</span>, <span class="tk-str">"Tailwind"</span>],
+  <span class="tk-prop">architecture</span>: [<span class="tk-str">"CRM / ERP"</span>, <span class="tk-str">"REST APIs"</span>, <span class="tk-str">"Multi-Currency Ledger"</span>],
+  <span class="tk-prop">principle</span>: <span class="tk-str">"Clean code is the foundation of scale."</span>
+};</code></pre>
+
+              <pre class="code-pane" data-pane="systems"><code>{
+  <span class="tk-prop">"production_systems"</span>: {
+    <span class="tk-prop">"Serva2z"</span>: <span class="tk-str">"Real Estate CRM + 3-Currency Accounting + Drive API"</span>,
+    <span class="tk-prop">"PKHub_CRM"</span>: <span class="tk-str">"International Student Lifecycle &amp; Installments"</span>,
+    <span class="tk-prop">"PKHub_CMS"</span>: <span class="tk-str">"Custom SEO CMS + 24/7 AI Chatbot + Webinars"</span>,
+    <span class="tk-prop">"MSH_Egypt"</span>: <span class="tk-str">"Sales Pipeline CRM &amp; Marketing Portal"</span>,
+    <span class="tk-prop">"OPS360"</span>: <span class="tk-str">"Enterprise Consulting CMS"</span>
+  },
+  <span class="tk-prop">"integrations"</span>: [<span class="tk-str">"Payment Gateways"</span>, <span class="tk-str">"WhatsApp API"</span>, <span class="tk-str">"Google Drive"</span>]
+}</code></pre>
+
+              <pre class="code-pane" data-pane="impact"><code><span class="tk-cmt"># Knowledge Partner &amp; Tech Trainer</span>
+- <span class="tk-kw">Organizations</span>: UNICEF · Habitat Association · Turkish Red Crescent
+- <span class="tk-kw">Reach</span>: Thousands of youth trained in interactive bootcamps
+- <span class="tk-kw">Tracks</span>:
+  * Artificial Intelligence (AI) in practical workflows
+  * Blockchain &amp; digital transactions
+  * Google Workspace &amp; productivity tools
+  * Startup &amp; entrepreneurship mindset</code></pre>
+            </div>
+
+            <div class="terminal-footer">
+              <div class="profile-chip">
+                <img src="./assets/images/about/about-image-02.jpg" alt="Muhammed Colak" class="profile-avatar" />
+                <div>
+                  <div class="profile-chip-name">Muhammed Colak</div>
+                  <div class="profile-chip-loc font-mono">Turkey · Remote Worldwide</div>
+                </div>
+              </div>
+              <span class="clean-code-pill font-mono">clean_code = true</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====== Tech Stack Ribbon ====== -->
+    <section class="stack-strip" aria-label="Technical Stack">
+      <div class="container">
+        <div class="stack-grid">
+          <div class="stack-group">
+            <span class="stack-label font-mono" data-i18n="stack.backend">الواجهة الخلفية والأنظمة</span>
+            <div class="stack-tags font-mono">
+              <span>PHP 8</span>
+              <span>Laravel</span>
+              <span>REST APIs</span>
+              <span>MySQL</span>
+              <span>CRM / ERP</span>
+            </div>
+          </div>
+          <div class="stack-group">
+            <span class="stack-label font-mono" data-i18n="stack.frontend">الواجهات والتجربة</span>
+            <div class="stack-tags font-mono">
+              <span>JavaScript</span>
+              <span>HTML5 / CSS3</span>
+              <span>Tailwind CSS</span>
+              <span>Responsive UI</span>
+            </div>
+          </div>
+          <div class="stack-group">
+            <span class="stack-label font-mono" data-i18n="stack.cloud">الربط والسحابة</span>
+            <div class="stack-tags font-mono">
+              <span>Google Drive API</span>
+              <span>WhatsApp API</span>
+              <span>Payment Gateways</span>
+              <span>Cloud &amp; DNS</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====== About & Journey Bento ====== -->
+    <section id="about" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-kicker font-mono" data-i18n="about.kicker">// من أنا</span>
+          <h2 class="section-title" data-i18n="about.title">رحلة هندسة البرمجيات وبناء الأنظمة</h2>
+          <p class="section-desc" data-i18n="about.subtitle">
+            من شغف التعلم الذاتي في 2017 والعمل في تطوير البرمجيات منذ 2022، إلى التخرج بالمركز الأول في برمجة الحاسوب 2023 والوصول للسنة الرابعة في هندسة الحاسوب.
+          </p>
+        </div>
+
+        <div class="bento-grid">
+          <!-- Story Card -->
+          <article class="bento-card bento-story reveal">
+            <div class="card-eyebrow font-mono">01 / BIOGRAPHY</div>
+            <h3 class="bento-heading" data-i18n="about.storyTitle">أنا محمد جولاق، مهندس برمجيات.</h3>
+            <p class="bento-text" data-i18n="about.storyP1">
+              بدأت رحلتي في عام 2017 وأنا طالب في المرحلة الثانوية بتعلم تصميم واجهات الويب (HTML, CSS, JS) ذاتياً. وفي عام 2023 تخرجت من قسم برمجة الحاسوب بالمركز الأول على دفعتي، والتحقت في العام نفسه بقسم هندسة الحاسوب في تركيا حيث أدرس الآن في السنة الرابعة.
+            </p>
+            <p class="bento-text" data-i18n="about.storyP2">
+              منذ عام 2022 وأنا أعمل بشكل فعلي في مجال تطوير البرمجيات، وانطلقت في سوق العمل عن بُعد مع شركات متعددة، متخصصاً في بناء الأنظمة المعقدة مثل أنظمة إدارة العملاء (CRM)، الأنظمة المحاسبية، وحلول إدارة الشركات، إلى جانب تطوير مواقع قوية للشركات الناشئة.
+            </p>
+            <blockquote class="engineering-quote">
+              <span class="quote-mark font-mono">&ldquo;</span>
+              <span data-i18n="about.quote">أؤمن أن الكود النظيف هو أساس النجاح. عندما لا أكون مشغولاً بالبرمجة، ستجدني غالباً أقرأ أو أكتب.</span>
+            </blockquote>
+          </article>
+
+          <!-- Portrait Visual Card -->
+          <article class="bento-card bento-photo reveal" style="--delay: 0.08s">
+            <img src="./assets/images/about/about-image-01.jpg" alt="Muhammed Colak Software Engineer"
+              class="bento-img" />
+            <div class="photo-overlay">
+              <div class="photo-badge font-mono">
+                <span class="badge-num">+30</span>
+                <span data-i18n="about.projectsCount">مشروع وتدريب ناجح</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Milestones Timeline Card -->
+          <article class="bento-card bento-timeline reveal" style="--delay: 0.12s">
+            <div class="card-eyebrow font-mono">02 / TIMELINE</div>
+            <h3 class="bento-heading-sm" data-i18n="about.timelineTitle">محطات رئيسية</h3>
+            <ol class="timeline-list">
+              <li>
+                <span class="tl-year font-mono">2017</span>
+                <div>
+                  <strong data-i18n="about.tl1Title">البداية الذاتية</strong>
+                  <p data-i18n="about.tl1Desc">تعلم أساسيات الويب (HTML, CSS, JS) في المرحلة الثانوية.</p>
+                </div>
+              </li>
+              <li>
+                <span class="tl-year font-mono">2022</span>
+                <div>
+                  <strong data-i18n="about.tl2Title">انطلاق العمل في تطوير البرمجيات</strong>
+                  <p data-i18n="about.tl2Desc">بدء العمل المهني في مجال تطوير البرمجيات وبناء الأنظمة والمواقع منذ عام 2022.</p>
+                </div>
+              </li>
+              <li>
+                <span class="tl-year font-mono">2023</span>
+                <div>
+                  <strong data-i18n="about.tl3Title">الأول على الدفعة ودخول هندسة الحاسوب</strong>
+                  <p data-i18n="about.tl3Desc">التخرج من قسم برمجة الحاسوب بالمركز الأول على الدفعة، والالتحاق في العام نفسه بقسم هندسة الحاسوب.</p>
+                </div>
+              </li>
+              <li>
+                <span class="tl-year font-mono">NOW</span>
+                <div>
+                  <strong data-i18n="about.tl4Title">السنة الرابعة هندسة حاسوب ومطور أنظمة</strong>
+                  <p data-i18n="about.tl4Desc">أدرس حالياً في السنة الرابعة بقسم هندسة الحاسوب بالتوازي مع تطوير أنظمة CRM والمحاسبة وواجهات APIs.</p>
+                </div>
+              </li>
+            </ol>
+          </article>
+
+          <!-- Knowledge Partner & Training Card -->
+          <article class="bento-card bento-training reveal" style="--delay: 0.16s">
+            <div class="card-eyebrow font-mono">03 / KNOWLEDGE PARTNER</div>
+            <h3 class="bento-heading-sm" data-i18n="about.trainingTitle">تمكين الشباب والتدريب التقني</h3>
+            <p class="bento-text-sm" data-i18n="about.trainingDesc">
+              بالتعاون مع منظمات دولية ومحلية مثل اليونيسيف (UNICEF) وجمعية Habitat والهلال الأحمر التركي، ساهمت في تدريب آلاف الشباب عبر ورش عمل ومعسكرات تفاعلية في المجالات التالية:
+            </p>
+            <div class="training-grid">
+              <div class="training-pill">
+                <span class="tp-title" data-i18n="about.tr1Title">الذكاء الاصطناعي (AI)</span>
+                <span class="tp-sub" data-i18n="about.tr1Desc">تسخير التقنيات الحديثة في الحياة العملية</span>
+              </div>
+              <div class="training-pill">
+                <span class="tp-title" data-i18n="about.tr2Title">البلوكتشين (Blockchain)</span>
+                <span class="tp-sub" data-i18n="about.tr2Desc">فهم مستقبل التعاملات الرقمية</span>
+              </div>
+              <div class="training-pill">
+                <span class="tp-title" data-i18n="about.tr3Title">أدوات جوجل (Google Tools)</span>
+                <span class="tp-sub" data-i18n="about.tr3Desc">تعزيز الإنتاجية الرقمية للفرق</span>
+              </div>
+              <div class="training-pill">
+                <span class="tp-title" data-i18n="about.tr4Title">ريادة الأعمال</span>
+                <span class="tp-sub" data-i18n="about.tr4Desc">بناء عقلية المشاريع الناشئة من الصفر</span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====== Services Section ====== -->
+    <section id="services" class="section section-alt">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-kicker font-mono" data-i18n="services.kicker">// الخدمات</span>
+          <h2 class="section-title" data-i18n="services.title">ماذا أقدم لك؟</h2>
+          <p class="section-desc" data-i18n="services.subtitle">
+            من تطوير الأنظمة المعقدة إلى إدارة البنية التحتية السحابية، أضع خبرتي الهندسية لتكون جسراً لنجاح مشروعك.
+          </p>
+        </div>
+
+        <div class="services-grid">
+          <article class="service-card reveal">
+            <div class="service-top">
+              <div class="service-icon">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
+                  stroke-linecap="round" stroke-linejoin="round">
+                  <rect width="18" height="18" x="3" y="3" rx="2"></rect>
+                  <path d="M3 9h18"></path>
+                  <path d="M9 21V9"></path>
+                </svg>
+              </div>
+              <span class="service-num font-mono">01</span>
+            </div>
+            <h3 class="service-title" data-i18n="services.s1Title">تطوير حلول الويب المتقدمة</h3>
+            <p class="service-desc" data-i18n="services.s1Desc">
+              بناء تطبيقات ويب متكاملة (Full-Stack) وأنظمة إدارة مخصصة (مثل CRM وERP). أركز على كتابة كود نظيف وقابل للتطوير ليتحمل نمو مشروعك المستقبلي، مع ضمان تجربة مستخدم سلسة وأداء عالٍ.
+            </p>
+            <div class="service-tags font-mono">
+              <span>Full-Stack</span><span>CRM / ERP</span><span>Clean Code</span>
+            </div>
+          </article>
+
+          <article class="service-card reveal" style="--delay: 0.08s">
+            <div class="service-top">
+              <div class="service-icon">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
+                  stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path>
+                  <path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path>
+                </svg>
+              </div>
+              <span class="service-num font-mono">02</span>
+            </div>
+            <h3 class="service-title" data-i18n="services.s2Title">برمجة وربط الواجهات (API Integration)</h3>
+            <p class="service-desc" data-i18n="services.s2Desc">
+              بناء واجهات برمجية (APIs) آمنة وقابلة للتوسع باستخدام PHP Laravel، مع ربط سلس لخدمات الطرف الثالث الحيوية مثل بوابات الدفع الإلكتروني، WhatsApp API، وحلول التخزين السحابي.
+            </p>
+            <div class="service-tags font-mono">
+              <span>Laravel API</span><span>Payments</span><span>WhatsApp</span>
+            </div>
+          </article>
+
+          <article class="service-card reveal" style="--delay: 0.16s">
+            <div class="service-top">
+              <div class="service-icon">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
+                  stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"></path>
+                  <path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"></path>
+                </svg>
+              </div>
+              <span class="service-num font-mono">03</span>
+            </div>
+            <h3 class="service-title" data-i18n="services.s3Title">الاستشارات والتخطيط التقني</h3>
+            <p class="service-desc" data-i18n="services.s3Desc">
+              اختيار التقنيات الأنسب (Tech Stack)، رسم هيكلية النظام (Architecture)، وتحليل المتطلبات لتجنب التكاليف الزائدة والأخطاء الشائعة، مما يضع مشروعك على مسار النجاح منذ اليوم الأول.
+            </p>
+            <div class="service-tags font-mono">
+              <span>Architecture</span><span>Tech Stack</span><span>Discovery</span>
+            </div>
+          </article>
+
+          <article class="service-card reveal" style="--delay: 0.24s">
+            <div class="service-top">
+              <div class="service-icon">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
+                  stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M17.5 19H9a7 7 0 1 1 6.71-9h1.79a4.5 4.5 0 1 1 0 9Z"></path>
+                </svg>
+              </div>
+              <span class="service-num font-mono">04</span>
+            </div>
+            <h3 class="service-title" data-i18n="services.s4Title">إدارة السحابة والاستضافة (Cloud &amp; Hosting)</h3>
+            <p class="service-desc" data-i18n="services.s4Desc">
+              إدارة شاملة للبنية التحتية الرقمية، تشمل حجز وإدارة النطاقات (Domains)، الاستضافات، السيرفرات، وإعداد البريد الإلكتروني للشركات لضمان استقرار عملك وتشغيله بسلاسة دون انقطاع.
+            </p>
+            <div class="service-tags font-mono">
+              <span>Servers</span><span>Domains</span><span>Email Ops</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====== Projects Showcase Section ====== -->
+    <section id="projects" class="section">
+      <div class="container">
+        <div class="projects-header reveal">
+          <div>
+            <span class="section-kicker font-mono" data-i18n="projects.kicker">// أعمالي</span>
+            <h2 class="section-title" data-i18n="projects.title">إنجازات تتحدث عن نفسها</h2>
+            <p class="section-desc" data-i18n="projects.subtitle">
+              نماذج حقيقية لمشاريع تم تحويلها من مجرد أفكار إلى أنظمة ومنصات تعمل بكفاءة على أرض الواقع.
+            </p>
+          </div>
+
+          <div class="filter-bar" role="tablist" aria-label="Filter projects">
+            <button type="button" class="filter-btn active" data-filter="all" data-i18n="projects.filterAll">الكل (8)</button>
+            <button type="button" class="filter-btn" data-filter="crm" data-i18n="projects.filterCrm">أنظمة CRM</button>
+            <button type="button" class="filter-btn" data-filter="cms" data-i18n="projects.filterCms">منصات CMS</button>
+            <button type="button" class="filter-btn" data-filter="web" data-i18n="projects.filterWeb">مواقع شركات</button>
+          </div>
+        </div>
+
+        <div class="projects-grid" id="projectsGrid">
+          <!-- Rendered dynamically by app.js from structured project data -->
+        </div>
+      </div>
+    </section>
+
+    <!-- ====== Clients / Brands Section ====== -->
+    <section id="brands" class="section section-alt">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-kicker font-mono" data-i18n="brands.kicker">// عملائي</span>
+          <h2 class="section-title" data-i18n="brands.title">عملاء سعدت بالعمل معهم</h2>
+          <p class="section-desc" data-i18n="brands.subtitle">
+            أفتخر بشراكتي مع الشركات الناشئة والمؤسسات التي وثقت بي لتحويل أفكارها الرقمية إلى واقع ملموس.
+          </p>
+        </div>
+
+        <div class="brands-grid reveal">
+          <a href="https://serva2z.com/" target="_blank" rel="noopener noreferrer" class="brand-card" title="Serva2z">
+            <img src="./assets/images/brands/serva2z-white.png" alt="Serva2z" class="brand-img logo-dark" />
+            <img src="./assets/images/brands/serva2z.png" alt="Serva2z" class="brand-img logo-light" />
+          </a>
+          <a href="https://pkhub.info/" target="_blank" rel="noopener noreferrer" class="brand-card" title="PKHub">
+            <img src="./assets/images/brands/pkhub-white.svg" alt="PKHub" class="brand-img logo-dark" />
+            <img src="./assets/images/brands/pkhub.svg" alt="PKHub" class="brand-img logo-light" />
+          </a>
+          <a href="https://mshegypt.com/" target="_blank" rel="noopener noreferrer" class="brand-card" title="MSH Egypt">
+            <img src="./assets/images/brands/mshegypt-white.png" alt="MSH Egypt" class="brand-img logo-dark" />
+            <img src="./assets/images/brands/mshegypt.jpg" alt="MSH Egypt" class="brand-img logo-light brand-img-rounded" />
+          </a>
+          <a href="https://properties-gate.com/" target="_blank" rel="noopener noreferrer" class="brand-card" title="Properties Gate">
+            <img src="./assets/images/brands/properties-gate-white.png" alt="Properties Gate" class="brand-img logo-dark" />
+            <img src="./assets/images/brands/properties-gate.png" alt="Properties Gate" class="brand-img logo-light" />
+          </a>
+          <a href="https://next-move.info/" target="_blank" rel="noopener noreferrer" class="brand-card" title="Next Move">
+            <img src="./assets/images/brands/next-move-white.webp" alt="Next Move" class="brand-img logo-dark" />
+            <img src="./assets/images/brands/next-move.webp" alt="Next Move" class="brand-img logo-light" />
+          </a>
+          <a href="https://ops360.info/" target="_blank" rel="noopener noreferrer" class="brand-card" title="OPS360">
+            <img src="./assets/images/brands/ops360-white.svg" alt="OPS360" class="brand-img logo-dark" />
+            <img src="./assets/images/brands/ops360.svg" alt="OPS360" class="brand-img logo-light" />
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====== FAQ Section ====== -->
+    <section id="faq" class="section">
+      <div class="container faq-container">
+        <div class="section-header reveal">
+          <span class="section-kicker font-mono" data-i18n="faq.kicker">// الأسئلة الشائعة</span>
+          <h2 class="section-title" data-i18n="faq.title">هل لديك أي سؤال؟</h2>
+          <p class="section-desc" data-i18n="faq.subtitle">
+            إجابات واضحة لأكثر الأسئلة تكراراً حول الخدمات، التقنيات، وآلية العمل.
+          </p>
+        </div>
+
+        <div class="faq-list reveal" id="faqList">
+          <!-- Rendered by app.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- ====== CTA Banner ====== -->
+    <section class="cta-section">
+      <div class="container">
+        <div class="cta-card reveal">
+          <div class="cta-content">
+            <span class="section-kicker font-mono" data-i18n="cta.kicker">// استشارة تقنية مجانية</span>
+            <h2 class="cta-title" data-i18n="cta.title">هل أنت مستعد لتحويل فكرتك إلى واقع؟ استشر مجاناً.</h2>
+            <p class="cta-desc" data-i18n="cta.desc">
+              لا تترك أفكارك على الأوراق فقط. دعنا نناقش تفاصيل مشروعك ونرسم خارطة طريق تقنية لنجاحه، دون أي التزام مادي.
+            </p>
+          </div>
+          <div class="cta-action">
+            <a href="https://wa.me/+905378239405" target="_blank" rel="noopener noreferrer" class="btn btn-emerald">
+              <span data-i18n="cta.button">احجز استشارة مجانية الآن</span>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                stroke-linecap="round" stroke-linejoin="round" class="dir-arrow">
+                <path d="m15 18-6-6 6-6"></path>
+              </svg>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====== Contact Section ====== -->
+    <section id="contact" class="section section-alt">
+      <div class="container contact-grid">
+        <div class="contact-info reveal">
+          <span class="section-kicker font-mono" data-i18n="contact.kicker">// لنبدأ العمل معاً</span>
+          <h2 class="contact-title" data-i18n="contact.title">
+            هل لديك مشروع في ذهنك أو فكرة تود مناقشتها؟
+          </h2>
+          <p class="contact-desc" data-i18n="contact.desc">
+            أنا متاح دائماً للحديث عن كيف يمكنني مساعدتك في بناء نظامك أو موقعك القادم. لا تتردد في مراسلتي.
+          </p>
+
+          <div class="contact-cards">
+            <div class="contact-item">
+              <div class="contact-icon">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                  stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"></path>
+                  <circle cx="12" cy="10" r="3"></circle>
+                </svg>
+              </div>
+              <div>
+                <div class="contact-label" data-i18n="contact.locationLabel">أقيم في</div>
+                <div class="contact-val" data-i18n="contact.locationVal">تركيا (متاح عن بُعد عالمياً)</div>
+              </div>
+            </div>
+
+            <div class="contact-item">
+              <div class="contact-icon">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                  stroke-linecap="round" stroke-linejoin="round">
+                  <path
+                    d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z">
+                  </path>
+                </svg>
+              </div>
+              <div>
+                <div class="contact-label" data-i18n="contact.whatsappLabel">واتساب / هاتف</div>
+                <a href="https://wa.me/+905378239405" target="_blank" rel="noopener noreferrer"
+                  class="contact-val font-mono" dir="ltr">+90 537 823 94 05</a>
+              </div>
+            </div>
+
+            <div class="contact-item">
+              <div class="contact-icon">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                  stroke-linecap="round" stroke-linejoin="round">
+                  <rect width="20" height="16" x="2" y="4" rx="2"></rect>
+                  <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path>
+                </svg>
+              </div>
+              <div class="contact-emails">
+                <div class="contact-label" data-i18n="contact.emailLabel">البريد الإلكتروني</div>
+                <div class="email-row">
+                  <a href="mailto:muhammed@devcolak.com" class="contact-val font-mono">muhammed@devcolak.com</a>
+                  <button type="button" class="copy-btn font-mono" data-copy="muhammed@devcolak.com"
+                    data-i18n="contact.copy">نسخ</button>
+                </div>
+                <div class="email-row">
+                  <a href="mailto:dev.mcolak@gmail.com" class="contact-val font-mono">dev.mcolak@gmail.com</a>
+                  <button type="button" class="copy-btn font-mono" data-copy="dev.mcolak@gmail.com"
+                    data-i18n="contact.copy">نسخ</button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="contact-form-wrap reveal" style="--delay: 0.1s">
+          <form class="contact-form" action="https://formsubmit.co/mohamadsytr99@gmail.com" method="POST">
+            <input type="hidden" name="_next" value="https://jolaq227.github.io/" />
+            <input type="hidden" name="_cc" value="mohamadsytr99@gmail.com" />
+            <input type="hidden" name="_subject" value="Contact us Form" />
+            <input type="hidden" name="_captcha" value="false" />
+            <input type="hidden" name="_template" value="table" />
+
+            <h3 class="form-title" data-i18n="contact.formTitle">أرسل لي رسالة</h3>
+
+            <div class="form-group">
+              <label for="fullName" data-i18n="contact.nameLabel">الاسم الكامل *</label>
+              <input id="fullName" type="text" name="fullName" required placeholder="محمد أحمد"
+                data-i18n-placeholder="contact.namePlaceholder" />
+            </div>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label for="email" data-i18n="contact.emailInputLabel">الايميل *</label>
+                <input id="email" type="email" name="email" required placeholder="example@yourmail.com" dir="ltr" />
+              </div>
+              <div class="form-group">
+                <label for="phone" data-i18n="contact.phoneLabel">رقم الهاتف *</label>
+                <input id="phone" type="text" name="phone" required placeholder="+90 537 823 94 05" dir="ltr" />
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="message" data-i18n="contact.messageLabel">الرسالة *</label>
+              <textarea id="message" name="message" rows="4" required placeholder="اكتب تفاصيل فكرتك أو مشروعك هنا..."
+                data-i18n-placeholder="contact.messagePlaceholder"></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-primary btn-full" data-i18n="contact.submit">
+              إرسال الرسالة
+            </button>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ====== Footer ====== -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <a href="#home" class="brand">
+          <img src="./assets/images/logo/logo-white.svg" alt="Colak Logo" class="brand-logo logo-dark" />
+          <img src="./assets/images/logo/logo.svg" alt="Colak Logo" class="brand-logo logo-light" />
+        </a>
+        <p class="footer-quote" data-i18n="footer.quote">
+          "البرمجة ليست مجرد كتابة أكواد، بل هي فن إيجاد الحلول."
+        </p>
+      </div>
+
+      <div class="footer-social">
+        <a href="https://x.com/devcolak" target="_blank" rel="noopener noreferrer" aria-label="X (Twitter)" class="social-link">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
+            <path
+              d="M17.7512 2.96094H20.818L14.1179 10.6187L22 21.0391H15.8284L10.9946 14.7191L5.4636 21.0391H2.39492L9.56132 12.8483L2 2.96094H8.32824L12.6976 8.73762L17.7512 2.96094ZM16.6748 19.2035H18.3742L7.40492 4.70014H5.58132L16.6748 19.2035Z" />
+          </svg>
+        </a>
+        <a href="https://www.instagram.com/devcolak/" target="_blank" rel="noopener noreferrer" aria-label="Instagram"
+          class="social-link">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+            stroke-linecap="round" stroke-linejoin="round">
+            <rect width="20" height="20" x="2" y="2" rx="5" ry="5"></rect>
+            <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+            <line x1="17.5" x2="17.51" y1="6.5" y2="6.5"></line>
+          </svg>
+        </a>
+        <a href="https://www.linkedin.com/in/muhammed-colak/" target="_blank" rel="noopener noreferrer"
+          aria-label="LinkedIn" class="social-link">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+            stroke-linecap="round" stroke-linejoin="round">
+            <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path>
+            <rect width="4" height="12" x="2" y="9"></rect>
+            <circle cx="4" cy="4" r="2"></circle>
+          </svg>
+        </a>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <p class="font-mono">© 2026 Muhammed Colak — All Rights Reserved</p>
+    </div>
+  </footer>
+
+  <!-- ====== Project Case Study Modal ====== -->
+  <div class="modal-backdrop" id="projectModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle" hidden>
+    <div class="modal-panel">
+      <button type="button" class="modal-close" id="modalClose" aria-label="Close modal">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+          stroke-linecap="round" stroke-linejoin="round">
+          <line x1="18" y1="6" x2="6" y2="18"></line>
+          <line x1="6" y1="6" x2="18" y2="18"></line>
+        </svg>
+      </button>
+      <div class="modal-media">
+        <img id="modalImage" src="" alt="" />
+      </div>
+      <div class="modal-body">
+        <span class="project-badge font-mono" id="modalCategory"></span>
+        <h3 class="modal-title" id="modalTitle"></h3>
+        <p class="modal-desc" id="modalDesc"></p>
+        <div class="modal-highlights">
+          <h4 class="font-mono" data-i18n="projects.highlightsLabel">أبرز المميزات الهندسية</h4>
+          <ul id="modalHighlights"></ul>
+        </div>
+        <div class="modal-stack font-mono" id="modalStack"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Back To Top -->
+  <button type="button" class="back-to-top" id="backToTop" aria-label="Back to top">
+    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"
+      stroke-linecap="round" stroke-linejoin="round">
+      <path d="m18 15-6-6-6 6"></path>
+    </svg>
+  </button>
+
+  <!-- Toast notification -->
+  <div class="toast font-mono" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="./app.js"></script>
+</body>
+
+</html>
