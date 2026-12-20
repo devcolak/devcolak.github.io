@@ -71,16 +71,16 @@
         "من تطوير الأنظمة المعقدة إلى إدارة البنية التحتية السحابية، أضع خبرتي الهندسية لتكون جسراً لنجاح مشروعك.",
       "services.s1Title": "تطوير حلول الويب المتقدمة",
       "services.s1Desc":
-        "بناء تطبيقات ويب متكاملة (Full-Stack) وأنظمة إدارة مخصصة (مثل CRM وERP). أركز على كتابة كود نظيف وقابل للتطوير ليتحمل نمو مشروعك المستقبلي، مع ضمان تجربة مستخدم سلسة وأداء عالٍ.",
+        "بناء تطبيقات ويب متكاملة (Full-Stack) وأنظمة إدارة مخصصة (مثل CRM وERP) بمساعدة أدوات الذكاء الاصطناعي لتسريع التطوير ورفع جودة الاختبارات، مع كود نظيف وقابل للتوسع وأداء عالٍ.",
       "services.s2Title": "برمجة وربط الواجهات (API Integration)",
       "services.s2Desc":
-        "بناء واجهات برمجية (APIs) آمنة وقابلة للتوسع باستخدام PHP Laravel، مع ربط سلس لخدمات الطرف الثالث الحيوية مثل بوابات الدفع الإلكتروني، WhatsApp API، وحلول التخزين السحابي.",
+        "بناء واجهات برمجية (APIs) آمنة وقابلة للتوسع باستخدام PHP Laravel بمساعدة الذكاء الاصطناعي، مع ربط سلس لخدمات OpenAI API وبوابات الدفع الإلكتروني وWhatsApp API وحلول التخزين السحابي لأتمتة العمليات الذكية.",
       "services.s3Title": "الاستشارات والتخطيط التقني",
       "services.s3Desc":
-        "اختيار التقنيات الأنسب (Tech Stack)، رسم هيكلية النظام (Architecture)، وتحليل المتطلبات لتجنب التكاليف الزائدة والأخطاء الشائعة، مما يضع مشروعك على مسار النجاح منذ اليوم الأول.",
+        "اختيار التقنيات الأنسب (Tech Stack)، رسم هيكلية النظام (Architecture)، وتحليل المتطلبات بمساعدة الذكاء الاصطناعي لتسريع النمذجة وتفادي الأخطاء الشائعة، مما يضع مشروعك على مسار النجاح منذ اليوم الأول.",
       "services.s4Title": "إدارة السحابة والاستضافة (Cloud & Hosting)",
       "services.s4Desc":
-        "إدارة شاملة للبنية التحتية الرقمية، تشمل حجز وإدارة النطاقات (Domains)، الاستضافات، السيرفرات، وإعداد البريد الإلكتروني للشركات لضمان استقرار عملك وتشغيله بسلاسة دون انقطاع.",
+        "إدارة شاملة للبنية التحتية الرقمية من النطاقات والاستضافات والسيرفرات والبريد الإلكتروني للشركات، مع الاستعانة بأدوات المراقبة والتحليل بالذكاء الاصطناعي لرصد الأعطال مبكراً وضمان استقرار التشغيل دون انقطاع.",
 
       "projects.kicker": "// أعمالي",
       "projects.title": "إنجازات تتحدث عن نفسها",
@@ -194,16 +194,16 @@
         "From mission-critical internal platforms to cloud infrastructure management, I bridge engineering depth with business impact.",
       "services.s1Title": "Full-Stack Web & Custom Systems",
       "services.s1Desc":
-        "End-to-end web applications and bespoke management platforms (CRM & ERP) built with clean, maintainable, and scalable code tailored to your growth.",
+        "End-to-end web applications and bespoke CRM/ERP systems engineered with AI-assisted workflows to accelerate delivery, strengthen testing, and keep code clean and scalable.",
       "services.s2Title": "API Engineering & Integrations",
       "services.s2Desc":
-        "Secure, scalable REST APIs built with PHP Laravel, seamlessly connecting payment gateways, WhatsApp API, and cloud storage services.",
+        "Secure, scalable REST APIs built with PHP Laravel and AI-assisted engineering, seamlessly connecting OpenAI API, payment gateways, WhatsApp API, and cloud storage for smart automation.",
       "services.s3Title": "Technical Consulting & Architecture",
       "services.s3Desc":
-        "Selecting the right tech stack, designing resilient system architecture, and scoping requirements clearly to avoid costly mistakes from day one.",
+        "Selecting the right tech stack, designing resilient system architecture, and scoping requirements with AI-assisted analysis and rapid prototyping to prevent costly mistakes from day one.",
       "services.s4Title": "Cloud, Hosting & Infrastructure",
       "services.s4Desc":
-        "Complete management of domains, servers, hosting environments, and corporate email infrastructure so your business runs reliably without downtime.",
+        "Complete management of domains, servers, cloud hosting, and corporate email, enhanced with AI-assisted monitoring and diagnostics to detect issues early and ensure zero-downtime reliability.",
 
       "projects.kicker": "// SELECTED WORK",
       "projects.title": "Systems Built for Production",
@@ -317,16 +317,16 @@
         "Karmaşık iş yazılımlarından bulut altyapı yönetimine kadar, mühendislik deneyimimi projenizin başarısına dönüştürüyorum.",
       "services.s1Title": "İleri Düzey Web ve Özel Sistem Geliştirme",
       "services.s1Desc":
-        "Uçtan uca (Full-Stack) web uygulamaları ve özel yönetim sistemleri (CRM, ERP). İşletmenizin büyümesine ayak uydurabilen temiz, ölçeklenebilir kod ve akıcı kullanıcı deneyimi sunuyorum.",
+        "Yapay zeka destekli geliştirme süreçleriyle hızlandırılmış, test kalitesi güçlendirilmiş ve temiz, ölçeklenebilir kod yapısına sahip uçtan uca (Full-Stack) web uygulamaları ve özel CRM/ERP sistemleri.",
       "services.s2Title": "API Mühendisliği ve Entegrasyonlar",
       "services.s2Desc":
-        "PHP Laravel ile güvenli ve ölçeklenebilir REST API'ler geliştiriyor; ödeme sistemleri, WhatsApp API ve bulut depolama servislerini sisteminize sorunsuz entegre ediyorum.",
+        "Yapay zeka destekli mühendislik ve PHP Laravel ile güvenli, ölçeklenebilir REST API'ler geliştiriyor; akıllı otomasyon için OpenAI API, ödeme sistemleri, WhatsApp API ve bulut depolama servislerini entegre ediyorum.",
       "services.s3Title": "Teknik Danışmanlık ve Mimari Planlama",
       "services.s3Desc":
-        "Doğru teknoloji yığınını (Tech Stack) seçme, sistem mimarisini tasarlama ve gereksinim analizini doğru yaparak projenizi ilk günden itibaren maliyetli hatalardan koruyorum.",
+        "Yapay zeka destekli analiz ve hızlı prototipleme ile doğru teknoloji yığınını (Tech Stack) seçiyor, sağlam sistem mimarisi tasarlıyor ve projenizi ilk günden maliyetli hatalardan koruyorum.",
       "services.s4Title": "Bulut, Sunucu ve Hosting Yönetimi",
       "services.s4Desc":
-        "Alan adı (Domain) yönetimi, bulut sunucu kurulumu, güvenlik yapılandırması ve kurumsal e-posta altyapısının kesintisiz yönetimiyle teknik yükü üzerinizden alıyorum.",
+        "Alan adı, sunucu, bulut hosting ve kurumsal e-posta altyapısının uçtan uca yönetimi; yapay zeka destekli izleme ve arıza analiziyle sorunları erken tespit ederek kesintisiz çalışma sağlıyorum.",
 
       "projects.kicker": "// PROJELERİM",
       "projects.title": "Üretim Ortamında Çalışan Sistemler",
